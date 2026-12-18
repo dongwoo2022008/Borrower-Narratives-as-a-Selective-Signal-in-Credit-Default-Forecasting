@@ -1,4 +1,4 @@
-## Table B1. Text Effects by Text Representation (Δ = Text-merged − Structured-only)
+## Table S1 (manuscript Online Supplement S1). Text Effects by Text Representation (Δ = Text-merged − Structured-only)
 
 Design identical to the main analysis (50 stratified 80/20 splits; fixed CAT specification;
 struct-band uncertainty; credit-score 30/70 risk tiers). Dense embeddings: MiniLM (384-d,

@@ -1,4 +1,4 @@
-# Table C1. Text Effects under Full-Sample vs. Fold-Internal Preprocessing
+# Table S2 (manuscript Online Supplement S2). Text Effects under Full-Sample vs. Fold-Internal Preprocessing
 
 Re-implemented pipeline from raw narrative texts (Okt morphological analysis, content POS,
 negation/emphasis tagging, stopwords, document-frequency filter, TF-IDF top-100, min_df=2,
